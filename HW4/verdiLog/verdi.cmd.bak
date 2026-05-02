@@ -1,0 +1,19 @@
+wvCreateWindow
+wvOpenFile -win $_nWave2 {/home/st53/HW4/waves.fsdb}
+verdiSetActWin -dock widgetDock_MTB_SOURCE_TAB_1
+verdiWindowResize -win $_Verdi_1 "380" "224" "879" "752"
+verdiDockWidgetSetCurTab -dock windowDock_OneSearch
+verdiSetActWin -win $_OneSearch
+verdiDockWidgetSetCurTab -dock windowDock_nWave_2
+verdiSetActWin -win $_nWave2
+verdiDockWidgetSetCurTab -dock widgetDock_<Message>
+verdiSetActWin -dock widgetDock_<Message>
+nsMsgSwitchTab -tab cmpl
+nsMsgSwitchTab -tab trace
+nsMsgSwitchTab -tab search
+nsMsgSwitchTab -tab intercon
+verdiDockWidgetSetCurTab -dock windowDock_nWave_2
+verdiSetActWin -win $_nWave2
+verdiSetActWin -dock widgetDock_MTB_SOURCE_TAB_1
+verdiSetActWin -dock widgetDock_<Inst._Tree>
+debExit

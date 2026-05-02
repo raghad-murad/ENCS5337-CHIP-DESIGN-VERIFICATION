@@ -1,0 +1,26 @@
+Command: /home/st53/HW2/./simv -l run.log
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  Apr 11 02:30 2026
+*Verdi* Loading libsscore_vcs202206.so
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2, Linux x86_64/64bit, 11/22/2022
+(C) 1996 - 2022 by Synopsys, Inc.
+*Verdi* : Create FSDB file 'waves.fsdb'
+*Verdi* : Begin traversing the scope (my_mem_tb), layer (0).
+*Verdi* : End of traversing.
+
+- data_read_queue : 
+  [0] = 8'ha9
+  [1] = 8'hf8
+  [2] = 8'h8d
+  [3] = 8'h18
+  [4] = 8'h4f
+  [5] = 8'hb7
+
+- Error Counter = 0
+$finish called from file "./verif/my_mem_tb.sv", line 102.
+$finish at simulation time                  165
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 165
+CPU Time:      0.370 seconds;       Data structure size:   0.0Mb
+Sat Apr 11 02:30:52 2026

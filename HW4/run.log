@@ -1,0 +1,51 @@
+Command: /home/st53/HW4/./simv -l run.log
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  May  3 02:25 2026
+*Verdi* Loading libsscore_vcs202206.so
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2, Linux x86_64/64bit, 11/22/2022
+(C) 1996 - 2022 by Synopsys, Inc.
+*Verdi* : Create FSDB file 'waves.fsdb'
+*Verdi* : Begin traversing the scope (top), layer (0).
+*Verdi* : End of traversing.
+
+- @150: generated data | address = 3536 | data_in = 3c
+
+- @150: generated data | address = e77d | data_in = e2
+
+- @150: generated data | address = 440b | data_in = df
+
+- @150: generated data | address = a940 | data_in = f7
+
+- @150: generated data | address = 79a6 | data_in = 1b
+
+- t = 650  - data_out = 9'h3c
+
+- @650: drive data | address = 3536 | data_in = 3c | expected_data = 3c
+
+- t = 1150  - data_out = 9'he2
+
+- @1150: drive data | address = e77d | data_in = e2 | expected_data = e2
+
+- t = 1650  - data_out = 9'h1df
+
+- @1650: drive data | address = 440b | data_in = df | expected_data = 1df
+
+- t = 2150  - data_out = 9'h1f7
+
+- @2150: drive data | address = a940 | data_in = f7 | expected_data = 1f7
+
+- t = 2650  - data_out = 9'h1b
+
+- @2650: drive data | address = 79a6 | data_in = 1b | expected_data = 1b
+
+ - t = 2850 - Total Errors = 0
+
+- @2850: Simulation Complete ...
+
+
+$finish at simulation time                 2850
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 2850
+CPU Time:      0.330 seconds;       Data structure size:   0.0Mb
+Sun May  3 02:25:47 2026
